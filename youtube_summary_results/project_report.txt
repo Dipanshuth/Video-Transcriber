@@ -1,0 +1,16 @@
+
+==============================
+PROJECT REPORT
+==============================
+
+Transcript Characters : 8268
+
+Transcript Words : 1401
+
+Chunks Created : 4
+
+Language : en
+
+Summary Words : 340
+
+Files Generated : 10

@@ -1,0 +1,1 @@
+Docker, Docker container, Docker image, Docker registry, Containerization, DevOps, Applications, Deployment, Environment, Docker architecture, Docker engine, Dockerfile, Docker Hub, Docker commands, Repository, Host server, Virtual machines, Open source, Software platform, Code execution

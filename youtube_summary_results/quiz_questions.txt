@@ -1,0 +1,10 @@
+1.  What is Docker and what was its primary purpose when it was introduced?
+2.  Explain what a Docker container is and what essential components it includes.
+3.  Describe the client-server architecture of Docker.
+4.  What is a Docker image, and how is it built using a Dockerfile?
+5.  Differentiate between a Docker image and a Docker container.
+6.  What is a Docker registry, and what are the two basic commands used to interact with it?
+7.  How does Docker facilitate the process of testing code faster and deploying applications?
+8.  According to the transcript, which global researcher predicts that more than 50% of companies will adopt Docker containers in production by 2023?
+9.  Expedia uses Docker for its business growth. What specific benefits did Expedia experience by choosing Docker, and approximately how many Docker containers do they run?
+10. List three specific Docker commands mentioned in the transcript and briefly explain their function.

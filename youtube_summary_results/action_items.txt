@@ -1,0 +1,35 @@
+Here are the action items, recommendations, and tasks mentioned in the text:
+
+*   **Learning Objectives/Tasks for the viewer:**
+    *   Understand the concept of Docker.
+    *   Understand the architecture of Docker.
+    *   Understand the major concepts of the Docker tool.
+    *   Learn about companies using Docker.
+    *   Run a few Docker commands.
+*   **Docker Image Management:**
+    *   Add, update, and share your Docker images.
+    *   Use push and pull commands to interact with Docker images in a registry.
+    *   Store a Docker image in Docker registry using the push command.
+    *   Retrieve an image from the Docker registry using the pull command.
+*   **Recommended Docker Workflow (General):**
+    *   Set up your development environment.
+    *   Create an image.
+    *   Create a Dockerfile for each component of your application.
+    *   Create containers and execute the required commands.
+    *   Test, share, and deploy a complete containerized application.
+*   **Demo Specific Tasks (for the user to follow or understand):**
+    *   Create a Dockerfile.
+    *   If you have source code and a Dockerfile, build your first Docker image.
+    *   Ensure that the containers launched from those images work correctly.
+    *   Check if you already have any Docker images (e.g., using `docker images`).
+    *   Execute a command to create a new Docker image.
+    *   Delete a Docker image (e.g., `Docker RM <image name>` or `Docker image RM <image name>`).
+    *   Pull Jenkins from the Docker Hub.
+    *   Execute `Docker images` after pulling to confirm download.
+    *   Create a Docker container (e.g., using `Docker create Jenkins`).
+    *   Execute `Docker PS -A` to see created containers.
+    *   If you want to start a container, execute `Docker start <file name>`.
+    *   If you want your container to be in the running state, type `Docker run <image name>`.
+*   **General Recommendations/Call to Action:**
+    *   If you have any questions about the topics covered, ask them in the comment section below.
+    *   Stay safe and keep learning.
